@@ -1,0 +1,11 @@
+@import 'tailwindcss';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  /*LIGHT MODE*/
+  --color-model-bg-light: #fff;
+
+  /*DARK MODE*/
+  --color-model-bg-dark: #000;
+}
